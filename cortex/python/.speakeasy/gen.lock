@@ -1,0 +1,284 @@
+lockVersion: 2.0.0
+id: aa447bdc-239e-4f55-9578-70d6137e7c13
+management:
+  docChecksum: ec746cad2f24407ea16c1390e0beaad5
+  docVersion: 0.1.0
+  speakeasyVersion: internal
+  generationVersion: internal
+  releaseVersion: 0.1.0
+  configChecksum: 7eec67e9d99b13f8880ff9249c9d70b1
+  repoURL: https://github.com/Uthereal-Labs/uthereal-sdk
+  repoSubDirectory: cortex/python
+  installationURL: https://github.com/Uthereal-Labs/uthereal-sdk.git#subdirectory=cortex/python
+features:
+  python:
+    additionalDependencies: 1.1.0
+    configurableModuleName: 0.2.0
+    constsAndDefaults: 1.0.8
+    core: 6.1.4
+    defaultEnabledRetries: 0.2.0
+    envVarSecurityUsage: 0.3.3
+    flatRequests: 1.0.1
+    flattening: 3.1.1
+    globalSecurity: 3.0.7
+    globalSecurityCallbacks: 1.0.0
+    globalSecurityFlattening: 1.0.0
+    globalServerURLs: 3.2.1
+    groups: 3.0.1
+    jsonlResponses: 0.2.2
+    methodArguments: 1.1.1
+    nameOverrides: 3.0.3
+    nullables: 1.0.2
+    responseFormat: 1.1.0
+    retries: 3.1.2
+    sdkHooks: 1.3.0
+    unions: 3.1.12
+trackedFiles:
+  .gitattributes:
+    last_write_checksum: sha1:53134de3ada576f37c22276901e1b5b6d85cd2da
+  .vscode/settings.json:
+    last_write_checksum: sha1:f84632c81029fcdda8c3b0c768d02b836fc80526
+  LICENSE:
+    last_write_checksum: sha1:0aa444e78acfd56e40a385bef50a8c1aa7812082
+  NOTICE:
+    last_write_checksum: sha1:6dab8b069b7b6dba564f33881cc3c28a73a61aba
+  USAGE.md:
+    last_write_checksum: sha1:5cc4425b8b3bd73779f02e82a27ec8e187b33f8f
+  docs/errors/erroroutput.md:
+    last_write_checksum: sha1:a5cfbb671e586569aac1564914eea5f9f4d5c0db
+  docs/models/cancelsessionturnrequest.md:
+    last_write_checksum: sha1:c1396fa96b2d2c661c1e09f33436c540c7601b4d
+  docs/models/createsessionrequest.md:
+    last_write_checksum: sha1:c0960d1634b24d1029891b79be8b6927c9d35487
+  docs/models/endsessionrequest.md:
+    last_write_checksum: sha1:387180ffe112b0a18862580900a3f2856e61a6c8
+  docs/models/externalanswersinput.md:
+    last_write_checksum: sha1:472b72a00e9e8ed74c1cf575e924b6f6d15b34f9
+  docs/models/externalinteractionanswer.md:
+    last_write_checksum: sha1:47759257833931e204d93901526947d45375c997
+  docs/models/externalmessageinput.md:
+    last_write_checksum: sha1:6f153d1cd45baede8b927cad136e9a2ef8e737a6
+  docs/models/externalsessioncancel.md:
+    last_write_checksum: sha1:abda439434c3b250f83edede879b362048c800cd
+  docs/models/externalsessioncreate.md:
+    last_write_checksum: sha1:21532b785cf255ac3aa02a2559622a6b80136ec0
+  docs/models/externalsessionend.md:
+    last_write_checksum: sha1:87d35a5fc86dabdf24b2de774d877397e1217b76
+  docs/models/externalsessionreceipt.md:
+    last_write_checksum: sha1:8c8e7f73b4074fd16cdac1d906d2af471606b30a
+  docs/models/scope.md:
+    last_write_checksum: sha1:20fa336533ed1e4498de615a4406d4417501442e
+  docs/models/security.md:
+    last_write_checksum: sha1:ce2871b49c1632d50e22d0b1ebe4999021d52313
+  docs/models/sendsessioninputrequest.md:
+    last_write_checksum: sha1:a35a2b4e28c151e63ae8231682aa7655554995a8
+  docs/models/sendsessioninputrequestbody.md:
+    last_write_checksum: sha1:0554e3b1f3180e4be7b634b9ce01e2480f382f59
+  docs/models/sessioncontrolline.md:
+    last_write_checksum: sha1:a2c56e6c5ae74269b1b9717c0ab3d108a7954d8b
+  docs/models/sessionevent.md:
+    last_write_checksum: sha1:726f7b7fffa1d622495bea6bbd72743492311568
+  docs/models/sessionfactsline.md:
+    last_write_checksum: sha1:78abf476f07077ef5672ec8981d49c2124623f04
+  docs/models/sessionprogressline.md:
+    last_write_checksum: sha1:5346de694fc6156fef5c315c07ec87a38d3ffc0c
+  docs/models/sessionstreamline.md:
+    last_write_checksum: sha1:3e954db1f5e59c20d0f9295f77a9b5b87ec2f2ea
+  docs/models/streamsessionrequest.md:
+    last_write_checksum: sha1:43c992e1573bbe78d51aae388ff273fb3bfd4eaa
+  docs/models/utils/retryconfig.md:
+    last_write_checksum: sha1:562c0f21e308ad10c27f85f75704c15592c6929d
+  docs/sdks/sessions/README.md:
+    last_write_checksum: sha1:43037a8a82d09012b3803c9c318a064f8ec28b16
+  py.typed:
+    last_write_checksum: sha1:8efc425ffe830805ffcc0f3055871bdcdc542c60
+  pylintrc:
+    last_write_checksum: sha1:e1e2c29861183ab47d20685a422a921f8418c3f6
+  pyproject.toml:
+    last_write_checksum: sha1:1a0085d79fcf9043a26d7ef32e6be6e642b7ca63
+  scripts/prepare_readme.py:
+    last_write_checksum: sha1:28e8a74b8a1a0671b0386ae56ed133fc54b225b8
+  scripts/publish.sh:
+    last_write_checksum: sha1:b290b25b36dca3d5eb1a2e66a2e1bcf2e7326cf3
+  src/uthereal_cortex/__init__.py:
+    last_write_checksum: sha1:eaca6d3d1c10ff9f8c8972c982e5c5a7d9a36843
+  src/uthereal_cortex/_hooks/__init__.py:
+    last_write_checksum: sha1:c5c2a507f5fecb9e2f07e8cc2babc613a5fe8bbc
+  src/uthereal_cortex/_hooks/sdkhooks.py:
+    last_write_checksum: sha1:cfea09fd57bebbbf611c00eb5026878b419fc98b
+  src/uthereal_cortex/_hooks/types.py:
+    last_write_checksum: sha1:233816d867bafe4402d1b0331e2bc97c24ddbc97
+  src/uthereal_cortex/_version.py:
+    last_write_checksum: sha1:48650f0f211acf77338dc6f68be283f2fec3a581
+  src/uthereal_cortex/basesdk.py:
+    last_write_checksum: sha1:4f4ae15e18020cfc0e37917cfa36568a5084ad9a
+  src/uthereal_cortex/errors/__init__.py:
+    last_write_checksum: sha1:1ce4564e5207e93bfa5e1a98af3abc31970aa18c
+  src/uthereal_cortex/errors/cortexdefaulterror.py:
+    last_write_checksum: sha1:b06f8df0cdb70c9fc64eb1121194e7264bce4445
+  src/uthereal_cortex/errors/cortexerror.py:
+    last_write_checksum: sha1:310eab03efce66662262a7e9c128a8281b324cf9
+  src/uthereal_cortex/errors/erroroutput.py:
+    last_write_checksum: sha1:1e187df68b9c741114a93e09b80d77de15d22ac4
+  src/uthereal_cortex/errors/no_response_error.py:
+    last_write_checksum: sha1:3baf467b8409000c3f983916774eb847366ed26d
+  src/uthereal_cortex/errors/responsevalidationerror.py:
+    last_write_checksum: sha1:3eab4d72c03c015b2839c1e9fd196d4c733ff397
+  src/uthereal_cortex/httpclient.py:
+    last_write_checksum: sha1:64084b020f37e054f5b020fb3588152fd0766269
+  src/uthereal_cortex/models/__init__.py:
+    last_write_checksum: sha1:5917641c3fc495a161245ca54b0df7a3695115cd
+  src/uthereal_cortex/models/cancelsessionturnop.py:
+    last_write_checksum: sha1:570d1b518a296f5ea8d055b52e58e8138bf66fb4
+  src/uthereal_cortex/models/createsessionop.py:
+    last_write_checksum: sha1:600bd0feed0803e261dc911a9a1d650e1efa4d97
+  src/uthereal_cortex/models/endsessionop.py:
+    last_write_checksum: sha1:e9e94541fd07f109b1eee55e665913980eb2cea7
+  src/uthereal_cortex/models/externalanswersinput.py:
+    last_write_checksum: sha1:15d5e39f5e664f25698e3f36c6be150943e8f3a8
+  src/uthereal_cortex/models/externalinteractionanswer.py:
+    last_write_checksum: sha1:b159691ffe7f41e2bdaa6562b7ce30de54845742
+  src/uthereal_cortex/models/externalmessageinput.py:
+    last_write_checksum: sha1:283afd920f306679408b33eb6c5070eb1d705dcf
+  src/uthereal_cortex/models/externalsessioncancel.py:
+    last_write_checksum: sha1:f350a13d163d39e442fa7f631bd57c271723790a
+  src/uthereal_cortex/models/externalsessioncreate.py:
+    last_write_checksum: sha1:0ed9dde17ed1a9eaf45f16f8af03559fa6eb3544
+  src/uthereal_cortex/models/externalsessionend.py:
+    last_write_checksum: sha1:a8593b7be537adbe5b44ba877b0f29d802026874
+  src/uthereal_cortex/models/externalsessionreceipt.py:
+    last_write_checksum: sha1:667b521b5dcd340078c28cb2aabe803dbe6208cd
+  src/uthereal_cortex/models/security.py:
+    last_write_checksum: sha1:e485d862ecae99bf1af38b9b2fe61e69e12da3a0
+  src/uthereal_cortex/models/sendsessioninputop.py:
+    last_write_checksum: sha1:096f17bc774026c5c77b869389c372b6c10ee1f4
+  src/uthereal_cortex/models/sessionevent.py:
+    last_write_checksum: sha1:9c71e1703c359d62d8a4c52aeb27e62399e97b8a
+  src/uthereal_cortex/models/sessionstreamline.py:
+    last_write_checksum: sha1:759c87952638495c682a6f0ba401f9f53d8001a4
+  src/uthereal_cortex/models/streamsessionop.py:
+    last_write_checksum: sha1:ec8fe57ab806b530cdf565f982692e53737f45a6
+  src/uthereal_cortex/py.typed:
+    last_write_checksum: sha1:8efc425ffe830805ffcc0f3055871bdcdc542c60
+  src/uthereal_cortex/sdk.py:
+    last_write_checksum: sha1:f18370e6dfae924215e63bc8e1de3fc367f2be08
+  src/uthereal_cortex/sdkconfiguration.py:
+    last_write_checksum: sha1:f100a4188c9f2f3b029c63a91d93e419b694a7cf
+  src/uthereal_cortex/sessions.py:
+    last_write_checksum: sha1:c14279a7b0ce228eb87f3e7fcc36fdc63045bb0f
+  src/uthereal_cortex/types/__init__.py:
+    last_write_checksum: sha1:87886a36979de71d9003a2cc8534412114356e94
+  src/uthereal_cortex/types/base64fileinput.py:
+    last_write_checksum: sha1:758477b7206d57c237cd55d328c82e1b9bf3fbd6
+  src/uthereal_cortex/types/basemodel.py:
+    last_write_checksum: sha1:b45a0a57a73831efd7a7b3ce26a278bee165044f
+  src/uthereal_cortex/utils/__init__.py:
+    last_write_checksum: sha1:100e29f171e60f3bb0fe45a62b26d354e75f000b
+  src/uthereal_cortex/utils/annotations.py:
+    last_write_checksum: sha1:a37ab6743af6401efd3b0c4e73b0673a18992877
+  src/uthereal_cortex/utils/datetimes.py:
+    last_write_checksum: sha1:88bff1fe37ee8616e7ff0dc983fa4c90e85b54b2
+  src/uthereal_cortex/utils/dynamic_imports.py:
+    last_write_checksum: sha1:d614d3f68d35d1c7f9d8142dc547d912550a5d50
+  src/uthereal_cortex/utils/enums.py:
+    last_write_checksum: sha1:0a7437f3549c2dbc1425a8856a3f5b77d08c831b
+  src/uthereal_cortex/utils/eventstreaming.py:
+    last_write_checksum: sha1:7f2b05bcf1c71d9913a3f0e24207094ac62de73e
+  src/uthereal_cortex/utils/forms.py:
+    last_write_checksum: sha1:fe99e23818e0faa0eb46400e8de1e0a4da06c81e
+  src/uthereal_cortex/utils/headers.py:
+    last_write_checksum: sha1:75acfc60692b5b2175ef44e7d97a4e4ebc36fdbb
+  src/uthereal_cortex/utils/jsonl.py:
+    last_write_checksum: sha1:b66c407f8051efb6a0249b9c97ae264b7967c765
+  src/uthereal_cortex/utils/logger.py:
+    last_write_checksum: sha1:70290e9fd97449364071efd46695278bb544c166
+  src/uthereal_cortex/utils/metadata.py:
+    last_write_checksum: sha1:0dd98bc8c41d086bfe8cf7e3c5c5d20b0375d89d
+  src/uthereal_cortex/utils/queryparams.py:
+    last_write_checksum: sha1:ae51bae76d9d89f14bb612b8448dbc847450d3ab
+  src/uthereal_cortex/utils/requestbodies.py:
+    last_write_checksum: sha1:47211855d63253eb4ae8561be5659013d6dd5c8d
+  src/uthereal_cortex/utils/retries.py:
+    last_write_checksum: sha1:6d360d567c5fa6887d08f7f6d03d78f9c4f556a0
+  src/uthereal_cortex/utils/security.py:
+    last_write_checksum: sha1:d8844a800b89a1be09089d76d2f6ca072ff94b41
+  src/uthereal_cortex/utils/serializers.py:
+    last_write_checksum: sha1:2c19adec58d16f55b2b747050b13817f1d1bb465
+  src/uthereal_cortex/utils/unmarshal_json_response.py:
+    last_write_checksum: sha1:ba45c89596ab612c96e08355c79c78388c89cba9
+  src/uthereal_cortex/utils/url.py:
+    last_write_checksum: sha1:6acad7b675f6aac462e322675b412590d1be00c6
+  src/uthereal_cortex/utils/values.py:
+    last_write_checksum: sha1:0b7f56aaeec53de28d05452965bed9898ec086ba
+examples:
+  createSession:
+    speakeasy-default-create-session:
+      parameters:
+        path:
+          agent_id: "e8d671d7-e639-4e0c-bec7-e7cc40a3e978"
+        header:
+          Idempotency-Key: "<value>"
+      responses:
+        "202":
+          application/json: {"session_id": "<id>"}
+        "400":
+          application/json: {"code": "<value>", "detail": "<value>"}
+        "503":
+          application/json: {"code": "<value>", "detail": "<value>"}
+  sendSessionInput:
+    speakeasy-default-send-session-input:
+      parameters:
+        path:
+          agent_id: "1dfc7ca5-3057-4311-8b5b-f5f2618db06c"
+          session_id: "<id>"
+        header:
+          Idempotency-Key: "<value>"
+      requestBody:
+        application/json: {"answers": []}
+      responses:
+        "202":
+          application/json: {"session_id": "<id>"}
+        "400":
+          application/json: {"code": "<value>", "detail": "<value>"}
+        "503":
+          application/json: {"code": "<value>", "detail": "<value>"}
+  streamSession:
+    speakeasy-default-stream-session:
+      parameters:
+        path:
+          agent_id: "89c14b66-0083-409f-8770-9ba4cd6e0f7a"
+          session_id: "<id>"
+        query:
+          startIndex: 0
+      responses:
+        "400":
+          application/json: {"code": "<value>", "detail": "<value>"}
+        "503":
+          application/json: {"code": "<value>", "detail": "<value>"}
+  cancelSessionTurn:
+    speakeasy-default-cancel-session-turn:
+      parameters:
+        path:
+          agent_id: "2331a281-2c5d-4651-abca-253ac7111b92"
+          session_id: "<id>"
+      responses:
+        "202":
+          application/json: {"session_id": "<id>"}
+        "400":
+          application/json: {"code": "<value>", "detail": "<value>"}
+        "503":
+          application/json: {"code": "<value>", "detail": "<value>"}
+  endSession:
+    speakeasy-default-end-session:
+      parameters:
+        path:
+          agent_id: "ae364632-59ed-47a3-b8fd-08b002cbfa3c"
+          session_id: "<id>"
+      responses:
+        "202":
+          application/json: {"session_id": "<id>"}
+        "400":
+          application/json: {"code": "<value>", "detail": "<value>"}
+        "503":
+          application/json: {"code": "<value>", "detail": "<value>"}
+examplesVersion: 1.0.2

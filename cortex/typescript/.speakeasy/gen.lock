@@ -1,0 +1,297 @@
+lockVersion: 2.0.0
+id: 70b87adf-2662-4e97-9999-c7cd9a825d2c
+management:
+  docChecksum: ec746cad2f24407ea16c1390e0beaad5
+  docVersion: 0.1.0
+  speakeasyVersion: internal
+  generationVersion: internal
+  releaseVersion: 0.1.0
+  configChecksum: 092921abb494f7e6f9411e6e0b3f0c95
+  repoURL: https://github.com/Uthereal-Labs/uthereal-sdk
+  repoSubDirectory: cortex/typescript
+  installationURL: https://github.com/Uthereal-Labs/uthereal-sdk
+features:
+  typescript:
+    additionalDependencies: 0.1.0
+    constsAndDefaults: 0.1.14
+    core: 3.31.6
+    defaultEnabledRetries: 0.1.0
+    envVarSecurityUsage: 0.1.2
+    globalSecurity: 2.82.16
+    globalSecurityCallbacks: 0.1.0
+    globalSecurityFlattening: 0.1.1
+    globalServerURLs: 2.83.1
+    groups: 2.81.3
+    jsonlResponses: 0.2.1
+    methodArguments: 0.1.2
+    nameOverrides: 2.81.4
+    nullables: 0.1.1
+    responseFormat: 0.3.0
+    retries: 2.83.2
+    sdkHooks: 0.4.0
+    unions: 2.86.8
+trackedFiles:
+  .gitattributes:
+    last_write_checksum: sha1:26d16d8297b104945139da8c25bd38feeaad3e25
+  .npmignore:
+    last_write_checksum: sha1:6572da81f2e7a978ec29c22c2210bf461c5897b2
+  .oxlintrc.json:
+    last_write_checksum: sha1:f14bd09c455fa2de0d94641369b7888d23ee62f2
+  FUNCTIONS.md:
+    last_write_checksum: sha1:8ba661f61d81a85d79073b67c187ecbbed4ff7fc
+  LICENSE:
+    last_write_checksum: sha1:0aa444e78acfd56e40a385bef50a8c1aa7812082
+  NOTICE:
+    last_write_checksum: sha1:6dab8b069b7b6dba564f33881cc3c28a73a61aba
+  RUNTIMES.md:
+    last_write_checksum: sha1:e45b854f02c357cbcfdb8c3663000e8339e16505
+  USAGE.md:
+    last_write_checksum: sha1:93fa61f498d22cae7b711cb4752a0ed0d9008ae2
+  docs/lib/utils/retryconfig.md:
+    last_write_checksum: sha1:bc4454e196fcd219f5a78da690375a884f5ed07b
+  docs/models/errors/error-output.md:
+    last_write_checksum: sha1:36e39f15da5e1a077af20d9c4d2131e7c4f32a0a
+  docs/models/external-answers-input.md:
+    last_write_checksum: sha1:c793348e40539219a385ffadb6e746d0cf6852f4
+  docs/models/external-interaction-answer.md:
+    last_write_checksum: sha1:64704f246b72fd586d3e370a7c64406c23e9909f
+  docs/models/external-message-input.md:
+    last_write_checksum: sha1:88d398df748dd52b64ee968668301d7d6f3cc0b7
+  docs/models/external-session-cancel.md:
+    last_write_checksum: sha1:0554166481fd5fbf4dc376fd49c5858cb15bfea8
+  docs/models/external-session-create.md:
+    last_write_checksum: sha1:8a99ef0b2103e65d69a53d50ef3195f27efd1fe7
+  docs/models/external-session-end.md:
+    last_write_checksum: sha1:a1a3abc04f56adf870a5ed39658d042cdcebaeae
+  docs/models/external-session-receipt.md:
+    last_write_checksum: sha1:4d129223bad3d99b2011da535f45dcf9521b0445
+  docs/models/operations/cancel-session-turn-request.md:
+    last_write_checksum: sha1:8ccd566e596825f8a516df86febc712cb97eaba8
+  docs/models/operations/create-session-request.md:
+    last_write_checksum: sha1:0e7a4c9c92eafcd2ac41c730c0123d3bbfb90489
+  docs/models/operations/end-session-request.md:
+    last_write_checksum: sha1:9d20c1228b55b82b80fb528aabb404b084f54772
+  docs/models/operations/send-session-input-request-body.md:
+    last_write_checksum: sha1:0a3352ef9a0e1e114a31fdb28bce81c0c895de6a
+  docs/models/operations/send-session-input-request.md:
+    last_write_checksum: sha1:ebe65c3990197d22ca9a47deee76c8b480feb165
+  docs/models/operations/stream-session-request.md:
+    last_write_checksum: sha1:da5a0626ac67440887436f8afdf22a6da64ad956
+  docs/models/scope.md:
+    last_write_checksum: sha1:b07defa448afc28265dbdaa607ce1e35536e3e66
+  docs/models/security.md:
+    last_write_checksum: sha1:346321d18dfd7151b5f5e87cfebf573e1717b077
+  docs/models/session-control-line.md:
+    last_write_checksum: sha1:80ce09e9a585d6ec3b1f671237017d614d49cef1
+  docs/models/session-event.md:
+    last_write_checksum: sha1:33d4f2ed0432731027299efe6bfcfa52b0c79066
+  docs/models/session-facts-line.md:
+    last_write_checksum: sha1:77380b324715dbc91fe5aee4fa3719086ab4d064
+  docs/models/session-progress-line.md:
+    last_write_checksum: sha1:56c7c0ce6afc8d8bcc7bcdc5ec3f1c69e4b31d2c
+  docs/models/session-stream-line.md:
+    last_write_checksum: sha1:ba6ded35ec0c540b7f90d2e8da7d6a468d4387ad
+  docs/sdks/sessions/README.md:
+    last_write_checksum: sha1:142c571b2d8284b9c65841335b64b833026b666f
+  examples/.env.template:
+    last_write_checksum: sha1:a99f2b0de82c1f9f739d166ec2206d92225062db
+  examples/README.md:
+    last_write_checksum: sha1:15a65502f0d74a620173a0a1b29b4b0d50c58604
+  examples/package.json:
+    last_write_checksum: sha1:29211807b6a3db42b8ea35f045690d70bb526af1
+  examples/sessionsCreate.example.ts:
+    last_write_checksum: sha1:9e69614098b6138b4b084f7e6556d1500d798297
+  jsr.json:
+    last_write_checksum: sha1:d1edfd9d3860177ad89933608cfaece2fd123646
+  package.json:
+    last_write_checksum: sha1:2a7b64665b2435a1c8eceab7ad1d3384b9f9a2bb
+  src/core.ts:
+    last_write_checksum: sha1:3aca4b0b701f446797ea0ac881b2f3548c02aa1f
+  src/funcs/sessions-cancel.ts:
+    last_write_checksum: sha1:f3c8281b3d291688311b50528c1e99e2dd5760e4
+  src/funcs/sessions-create.ts:
+    last_write_checksum: sha1:a115db4a0a45d2d5535936d0c411d26c0951a7b4
+  src/funcs/sessions-end.ts:
+    last_write_checksum: sha1:b9f31029094a7bda767dcfa3565660036c72e267
+  src/funcs/sessions-send-input.ts:
+    last_write_checksum: sha1:55161c98ad2aa6600fe0562a2fc99872a417e855
+  src/funcs/sessions-stream.ts:
+    last_write_checksum: sha1:3785407a1a438e81e070ba57d3c160394d9ad0ff
+  src/hooks/hooks.ts:
+    last_write_checksum: sha1:db62ac1a24b478e25c0eb59ffc43a1df007dc456
+  src/hooks/types.ts:
+    last_write_checksum: sha1:aa152ffd8f46557a71d0ea7a31cecf704179926c
+  src/index.ts:
+    last_write_checksum: sha1:29df71e2a8be83912f340d5eee9ff78f87773fef
+  src/lib/base64.ts:
+    last_write_checksum: sha1:665bbd65b819b6980f1a0371dfa270dc45727dd3
+  src/lib/config.ts:
+    last_write_checksum: sha1:67df5ce8ae8cad9183d63c0868f8845659a92195
+  src/lib/encodings.ts:
+    last_write_checksum: sha1:ec7b3337e157d807f3c8a2f055306c03aa97bc45
+  src/lib/files.ts:
+    last_write_checksum: sha1:961b640f6c66bf459c198760b89e9ad3d1838220
+  src/lib/http.ts:
+    last_write_checksum: sha1:d0149f2c2df7ffb6029b3f08d38f3b944bbc9f21
+  src/lib/jsonl.ts:
+    last_write_checksum: sha1:9dca0a170eade62325ebe921dd0712fb0bb79ab8
+  src/lib/logger.ts:
+    last_write_checksum: sha1:489bbd7f65ef920ca1df9fb50e4f2f9d77e395ac
+  src/lib/matchers.ts:
+    last_write_checksum: sha1:55b5a4b3129f31dd98799c57298d826895d2a174
+  src/lib/primitives.ts:
+    last_write_checksum: sha1:706f2e75185e7a354bd0f51db9eade15cd22a4c6
+  src/lib/retries.ts:
+    last_write_checksum: sha1:910c42c1c46d3262b51ec57c5ccb6c0cac2b5f04
+  src/lib/schemas.ts:
+    last_write_checksum: sha1:7a3bba3d251e0db254d74812fe37871ae7e5a586
+  src/lib/sdks.ts:
+    last_write_checksum: sha1:d9657cf1cc1ae797ba9abc42f04e69e620cf3d42
+  src/lib/security.ts:
+    last_write_checksum: sha1:b50be9209b6517d45ef8c7458cf9d2b977c39d65
+  src/lib/url.ts:
+    last_write_checksum: sha1:8f71de5df72f79c63c2cdbf577b544116f5b85dc
+  src/models/errors/cortex-default-error.ts:
+    last_write_checksum: sha1:65bca1e87ded0b248d8076a1c186f6b36b448775
+  src/models/errors/cortex-error.ts:
+    last_write_checksum: sha1:ae62ba3eda44bfbea2b51b50d608d3e5cca835c3
+  src/models/errors/error-output.ts:
+    last_write_checksum: sha1:6edf44aea1d56fbb2353f22c7f6da178bb8d8def
+  src/models/errors/http-client-errors.ts:
+    last_write_checksum: sha1:dcc5c38157b0dec8fd46e9ebaae997c75700f997
+  src/models/errors/response-validation-error.ts:
+    last_write_checksum: sha1:9a26915598be6aba2f315a964270e89dd6300f97
+  src/models/errors/sdk-validation-error.ts:
+    last_write_checksum: sha1:4540878c6932a7617fb2de1250e53b22176ed7e8
+  src/models/external-answers-input.ts:
+    last_write_checksum: sha1:30fa7f81ea21ff5970fc7aad6fd5a6d085eb1c55
+  src/models/external-interaction-answer.ts:
+    last_write_checksum: sha1:8dc062cc76f769cf1cb591d18cae0701e6bb518b
+  src/models/external-message-input.ts:
+    last_write_checksum: sha1:24a488fc44d5e7adde800ddb0bf6a091f87c27aa
+  src/models/external-session-cancel.ts:
+    last_write_checksum: sha1:5a8b1ceefd17b221fe9d1d57c3db14b415006572
+  src/models/external-session-create.ts:
+    last_write_checksum: sha1:c6762fa60d14d0c02f0ca6130a32cb320e01910b
+  src/models/external-session-end.ts:
+    last_write_checksum: sha1:8a1f85c532dcdcee994a664f7915dd2c89bf2a63
+  src/models/external-session-receipt.ts:
+    last_write_checksum: sha1:2240922d32866fe8238d962e56a1f86ef587c0ec
+  src/models/operations/cancel-session-turn.ts:
+    last_write_checksum: sha1:7e8e19ca6952ef026898d1bb0bb48c6eb7d5b9b0
+  src/models/operations/create-session.ts:
+    last_write_checksum: sha1:afe4913d92d9880745aeff1f979e77b8b2cafb5a
+  src/models/operations/end-session.ts:
+    last_write_checksum: sha1:1c0de7abe3ff89cc60c82dffebc7ed9db7e64bd5
+  src/models/operations/send-session-input.ts:
+    last_write_checksum: sha1:701273fa9e1d2ac780acef40eb98c31e99024faa
+  src/models/operations/stream-session.ts:
+    last_write_checksum: sha1:a8b790a8ddbe4c1d41cd8dd9278fb7d976d3ab48
+  src/models/security.ts:
+    last_write_checksum: sha1:d9060bf8babd2c2ab1e1a017bbd72336f27694de
+  src/models/session-event.ts:
+    last_write_checksum: sha1:f5319cf23ebd11b9c1cb1e888f8f66ad41b99143
+  src/models/session-stream-line.ts:
+    last_write_checksum: sha1:b6aad614beea2a3466a09d6e3dbf54332f0ecfbf
+  src/sdk/sdk.ts:
+    last_write_checksum: sha1:0ab217e1543a7a732f45a73c5eba550da51a7976
+  src/sdk/sessions.ts:
+    last_write_checksum: sha1:3b75f6513cf50fcf26fc17efbaba4dd07ea41e30
+  src/types/async.ts:
+    last_write_checksum: sha1:ae18c23784364a03dc92ca9b11ec526bf336e08b
+  src/types/blobs.ts:
+    last_write_checksum: sha1:5e9b2591bed2891ba7ddd3f8f7b4e994896488d5
+  src/types/const-date-time.ts:
+    last_write_checksum: sha1:a465b7ed6ffc8ff862fdc5f1515ddabb1ec25495
+  src/types/default-to-zero-value.ts:
+    last_write_checksum: sha1:6d65eaad234273c52f78d29c22449f68452379bd
+  src/types/enums.ts:
+    last_write_checksum: sha1:78fa716379c8301528e0fec201ffd0cc1a33681d
+  src/types/fp.ts:
+    last_write_checksum: sha1:0abe2b507c2b15db899bded5b46736023b554b61
+  src/types/operations.ts:
+    last_write_checksum: sha1:0309400036947e9593ce1a12a288f35d1f6d16ff
+  src/types/primitives.ts:
+    last_write_checksum: sha1:44eec35cab1b58205d2b614978e2ee9eac71ffc6
+  src/types/rfcdate.ts:
+    last_write_checksum: sha1:d2d6ee7f68ec61b3d64d699b3964eadfccf09f2c
+  src/types/smart-union.ts:
+    last_write_checksum: sha1:3c7f780200f718dd38c5af25a6acf54ecb15e132
+  src/types/streams.ts:
+    last_write_checksum: sha1:5e735c4872b3a34666c26d7fa1cc670228640f82
+  src/types/unrecognized.ts:
+    last_write_checksum: sha1:8954af0365b29404d2b4e6d50242270014f96034
+  tsconfig.json:
+    last_write_checksum: sha1:4f9c4daf3281a9be06591b2814e5bbcf98b5c803
+examples:
+  createSession:
+    speakeasy-default-create-session:
+      parameters:
+        path:
+          agent_id: "e8d671d7-e639-4e0c-bec7-e7cc40a3e978"
+        header:
+          Idempotency-Key: "<value>"
+      responses:
+        "202":
+          application/json: {"session_id": "<id>"}
+        "400":
+          application/json: {"code": "<value>", "detail": "<value>"}
+        "503":
+          application/json: {"code": "<value>", "detail": "<value>"}
+  sendSessionInput:
+    speakeasy-default-send-session-input:
+      parameters:
+        path:
+          agent_id: "1dfc7ca5-3057-4311-8b5b-f5f2618db06c"
+          session_id: "<id>"
+        header:
+          Idempotency-Key: "<value>"
+      requestBody:
+        application/json: {"answers": []}
+      responses:
+        "202":
+          application/json: {"session_id": "<id>"}
+        "400":
+          application/json: {"code": "<value>", "detail": "<value>"}
+        "503":
+          application/json: {"code": "<value>", "detail": "<value>"}
+  streamSession:
+    speakeasy-default-stream-session:
+      parameters:
+        path:
+          agent_id: "89c14b66-0083-409f-8770-9ba4cd6e0f7a"
+          session_id: "<id>"
+        query:
+          startIndex: 0
+      responses:
+        "400":
+          application/json: {"code": "<value>", "detail": "<value>"}
+        "503":
+          application/json: {"code": "<value>", "detail": "<value>"}
+  cancelSessionTurn:
+    speakeasy-default-cancel-session-turn:
+      parameters:
+        path:
+          agent_id: "2331a281-2c5d-4651-abca-253ac7111b92"
+          session_id: "<id>"
+      responses:
+        "202":
+          application/json: {"session_id": "<id>"}
+        "400":
+          application/json: {"code": "<value>", "detail": "<value>"}
+        "503":
+          application/json: {"code": "<value>", "detail": "<value>"}
+  endSession:
+    speakeasy-default-end-session:
+      parameters:
+        path:
+          agent_id: "ae364632-59ed-47a3-b8fd-08b002cbfa3c"
+          session_id: "<id>"
+      responses:
+        "202":
+          application/json: {"session_id": "<id>"}
+        "400":
+          application/json: {"code": "<value>", "detail": "<value>"}
+        "503":
+          application/json: {"code": "<value>", "detail": "<value>"}
+examplesVersion: 1.0.2
